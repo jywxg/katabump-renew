@@ -2,7 +2,7 @@ name: Katabump Auto Renew
 
 on:
   schedule:
-  - cron: '30 22 * * *'  # 每天 UTC 22:30 (北京时间 6:30点) 运行,根据服务到期时间自行修改
+  - cron: '30 */6 * * *'  # 每 6 小时一次(UTC 00:30/06:30/12:30/18:30 = 北京 08:30/14:30/20:30/02:30), 给 GitHub 定时延迟留余量
   workflow_dispatch: # 允许手动触发
 
 jobs:
