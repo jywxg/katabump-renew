@@ -2,7 +2,7 @@ name: Auto-renew-katabump
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 22 */3 * *' # 每隔3天11:30点(UTC 3:30) 运行
+    - cron: '0 0 4,8,12,16,20,24,28 * *' # 每 4 天 00:00 UTC（北京 08:00）: 2026-12-31 运行提示 "You will be able to as of 04 January (in 4 day(s))" → 2027-01-04 00:00 UTC 起可续，之后 01-08、01-12、01-16…
 
 jobs:
   Renew-katabump:
